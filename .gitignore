@@ -52,3 +52,5 @@ CONTRIBUTING.md
 
 # Share configuration names, never actual values
 !.env.example
+
+.vercel
