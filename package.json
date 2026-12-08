@@ -65,5 +65,6 @@
   "engines": {
     "node": ">=22.18"
   },
-  "license": "MIT"
+  "license": "MIT",
+  "description": "🧭 Sobre el Proyecto"
 }
