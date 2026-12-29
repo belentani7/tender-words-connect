@@ -22,3 +22,8 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# Secretos - nunca versionar ficheros .env reales
+.env
+.env.*
+!.env.example
