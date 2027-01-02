@@ -13,7 +13,7 @@ tocan. Los agentes de IA se identifican claramente como IA.
 
 Repositorio canónico: `github.com/belentani7/tender-words-connect`.
 `README.md` cuenta la visión; `AUDIT.md` registra lo que se auditó y por qué;
-`PROJECT_MASTER_PROMPT.md` describe el destino del producto.
+El historial de planificación se conserva fuera del repositorio.
 
 ## Stack (verificado el 2026-11-25)
 
